@@ -8,9 +8,7 @@ namespace Piatnashki
         private int[] platesValues;
         private bool closed = true;
 
-        /// <summary>
-        ///     Конструктор формы
-        /// </summary>
+        // Конструктор формы
         public MainForm()
         {
             InitializeComponent();
@@ -35,18 +33,16 @@ namespace Piatnashki
             howToPlayPanel.Visible = false;
         }
 
+        // Загрузка формы
         private void MainForm_Load(object sender, EventArgs e)
         {
             closed = true;
         }
 
+        // Проверка, закрыта ли форма
         public bool IsClosed() { return closed; }
 
-        /// <summary>
-        ///     Обработка события нажатия кнопки
-        /// </summary>
-        /// <param name="sender"></param>
-        /// <param name="e"></param>
+        // Обработка нажатия на плитку 1
         private void plate1_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(0, platesValues);
@@ -68,6 +64,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 2
         private void plate2_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(1, platesValues);
@@ -89,6 +86,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 3
         private void plate3_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(2, platesValues);
@@ -110,6 +108,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 4
         private void plate4_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(3, platesValues);
@@ -131,6 +130,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 5
         private void plate5_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(4, platesValues);
@@ -152,6 +152,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 6
         private void plate6_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(5, platesValues);
@@ -173,6 +174,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 7
         private void plate7_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(6, platesValues);
@@ -194,6 +196,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 8
         private void plate8_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(7, platesValues);
@@ -215,6 +218,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 9
         private void plate9_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(8, platesValues);
@@ -236,6 +240,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 10
         private void plate10_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(9, platesValues);
@@ -257,6 +262,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 11
         private void plate11_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(10, platesValues);
@@ -278,6 +284,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 12
         private void plate12_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(11, platesValues);
@@ -299,6 +306,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 13
         private void plate13_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(12, platesValues);
@@ -320,6 +328,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 14
         private void plate14_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(13, platesValues);
@@ -341,6 +350,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 15
         private void plate15_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(14, platesValues);
@@ -362,6 +372,7 @@ namespace Piatnashki
             }
         }
 
+        // Обработка нажатия на плитку 16
         private void plate16_Click(object sender, EventArgs e)
         {
             int res = MainClass.FindFreeNeightbor(15, platesValues);
@@ -383,6 +394,7 @@ namespace Piatnashki
             }
         }
 
+        // Запуск новой игры
         private void StartGameButton_Click(object sender, EventArgs e)
         {
 
@@ -402,11 +414,13 @@ namespace Piatnashki
             mainMenuPanel.Visible = false;
         }
 
+        // Открытие панели "Как играть"
         private void howToPlayButton_Click(object sender, EventArgs e)
         {
             howToPlayPanel.Visible = true;
         }
 
+        // Закрытие панели "Как играть"
         private void backButton_Click(object sender, EventArgs e)
         {
             howToPlayPanel.Visible = false;
